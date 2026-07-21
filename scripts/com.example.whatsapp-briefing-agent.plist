@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Template LaunchAgent. install.sh rewrites the paths for your machine.
+  If you edit by hand, replace:
+    __PROJECT_DIR__  with the absolute path to this project
+    __NPM_PATH__     with the output of `which npm`
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.example.whatsapp-briefing-agent</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/zsh</string>
+        <string>-lc</string>
+        <string>cd '__PROJECT_DIR__' &amp;&amp; '__NPM_PATH__' run daily</string>
+    </array>
+
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>7</integer>
+        <key>Minute</key>
+        <integer>45</integer>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>__PROJECT_DIR__/logs/agent.log</string>
+    <key>StandardErrorPath</key>
+    <string>__PROJECT_DIR__/logs/agent.log</string>
+
+    <key>RunAtLoad</key>
+    <false/>
+</dict>
+</plist>

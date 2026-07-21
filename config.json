@@ -1,0 +1,9 @@
+{
+  "groupAllowlist": [],
+  "silenceMinutes": 3,
+  "maxCollectMinutes": 20,
+  "lookbackCapHours": 72,
+  "minMessagesForSummary": 5,
+  "maxMessagesPerGroup": 500,
+  "briefingLanguage": "English"
+}
